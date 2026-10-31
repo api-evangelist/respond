@@ -1,4 +1,4 @@
-# Respond.io (respond)
+# Respond.io
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,155 +66,127 @@
 
 Respond.io is an AI-powered customer-conversation management platform that unifies omnichannel messaging - WhatsApp, Messenger, Instagram, Telegram, SMS, email, and website chat - into a single inbox. Its REST Developer API lets businesses manage contacts, send and read messages across channels, manage conversations, post comments, apply tags and custom fields, and subscribe to webhooks.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/respond/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/respond/refs/heads/main/apis.yml)
+**Areas:** Messaging · Omnichannel · Customer Conversations · WhatsApp · Artificial Intelligence
 
-## Tags
+## Respond.io on APIs.io
 
-- Messaging
-- Omnichannel
-- Customer Conversations
-- WhatsApp
-- AI
+Everything profiled for Respond.io is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/respond/](https://apis.io/providers/respond/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (6)
 
-- **Created:** 2026-06-20
-- **Modified:** 2026-06-20
+- [Respond.io Comments API](https://apis.io/apis/respond/respond-comments-api/) — Internal collaboration comments on a contact.
+- [Respond.io Contacts API](https://apis.io/apis/respond/respond-contacts-api/) — Create, read, update, merge, list, and delete contacts.
+- [Respond.io Conversations API](https://apis.io/apis/respond/respond-conversations-api/) — Open, close, status, and assign conversations.
+- [Respond.io Custom Fields API](https://apis.io/apis/respond/respond-custom-fields-api/) — Structured contact metadata definitions.
+- [Respond.io Messages API](https://apis.io/apis/respond/respond-messages-api/) — Send messages to contacts and read message history.
+- [Respond.io Tags API](https://apis.io/apis/respond/respond-tags-api/) — Workspace tags and contact tag assignment.
 
-## APIs
+### Published properties
 
-### Respond.io Contacts API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Access, create, update, merge, list, and delete contacts. Contacts are addressed by an identifier of the form id:{id}, email:{email}, or phone:{phone}, with support for tags, custom fields, lifecycle, and channel listing.
+#### Agentic access (1)
 
-- **Human URL:** [https://developers.respond.io/docs/api/c6e1aa937640e-contact](https://developers.respond.io/docs/api/c6e1aa937640e-contact)
-- **Base URL:** `https://api.respond.io/v2`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Respond Agentic Access](https://apis.io/agentic-access/respond/respond-agentic-access/)
 
-- Contacts
-- CRM
-- Identity
+#### Collections (7)
 
-#### Properties
+Postman and Open Collection request collections.
 
-- [Documentation](https://developers.respond.io/)
-- [API Reference](https://developers.respond.io/docs/api/c6e1aa937640e-contact)
-- [OpenAPI](openapi/respond-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/respond.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/respond.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Respond.io Developer API](https://apis.io/collections/respond/open-respond/)
+- [Respond.io Developer Comments API](https://apis.io/collections/respond/open-respond-comments-api/)
+- [Respond.io Developer Comments Contacts API](https://apis.io/collections/respond/open-respond-contacts-api/)
+- [Respond.io Developer Comments Conversations API](https://apis.io/collections/respond/open-respond-conversations-api/)
+- [Respond.io Developer Comments Custom Fields API](https://apis.io/collections/respond/open-respond-custom-fields-api/)
+- [Respond.io Developer Comments Messages API](https://apis.io/collections/respond/open-respond-messages-api/)
+- [Respond.io Developer Comments Tags API](https://apis.io/collections/respond/open-respond-tags-api/)
 
-### Respond.io Messages API
+#### Security (3)
 
-Send messages to a contact across any connected channel (text, attachment, quick replies, WhatsApp template, email) and read individual messages or list a contact's message history. Routes to the last interacted channel when channelId is omitted.
+Authentication, trust centre, and vulnerability disclosure.
 
-- **Human URL:** [https://developers.respond.io/docs/api/a748f5bfb1bb5-send-a-message](https://developers.respond.io/docs/api/a748f5bfb1bb5-send-a-message)
-- **Base URL:** `https://api.respond.io/v2`
+- [Respond Authentication](https://apis.io/security/respond/respond-authentication/)
+- [Respond Domain Security](https://apis.io/security/respond/respond-domain-security/)
+- [Respond Trust Center](https://apis.io/security/respond/respond-trust-center/)
 
-#### Tags
+#### Plans and pricing (1)
 
-- Messages
-- Send
-- Omnichannel
+Published plans, tiers and prices.
 
-#### Properties
+- [Respond Plans Pricing](https://apis.io/plans/respond/respond-plans-pricing/)
 
-- [Documentation](https://developers.respond.io/)
-- [API Reference](https://developers.respond.io/docs/api/42fc125b57906-messaging)
-- [OpenAPI](openapi/respond-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/respond.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/respond.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Rate limits (1)
 
-### Respond.io Conversations API
+Published request limits.
 
-Open and close conversations for a contact, set conversation status, and assign or unassign users (human agents or AI agents) to the conversation.
+- [Respond Rate Limits](https://apis.io/rate-limits/respond/respond-rate-limits/)
 
-- **Human URL:** [https://developers.respond.io/docs/api/fd927d6437cf5-conversation](https://developers.respond.io/docs/api/fd927d6437cf5-conversation)
-- **Base URL:** `https://api.respond.io/v2`
+#### FinOps (1)
 
-#### Tags
+What the API costs to run, by operation.
 
-- Conversations
-- Inbox
-- Assignment
+- [Respond Finops](https://apis.io/finops/respond/respond-finops/)
 
-#### Properties
+## Where to find this API
 
-- [Documentation](https://developers.respond.io/)
-- [API Reference](https://developers.respond.io/docs/api/fd927d6437cf5-conversation)
-- [OpenAPI](openapi/respond-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/respond.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/respond.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-### Respond.io Comments API
-
-Create internal comments on a contact's conversation for team collaboration, with support for mentioning users. Comments are not sent to the contact.
-
-- **Human URL:** [https://developers.respond.io/](https://developers.respond.io/)
-- **Base URL:** `https://api.respond.io/v2`
-
-#### Tags
-
-- Comments
-- Internal Notes
-- Collaboration
-
-#### Properties
-
-- [Documentation](https://developers.respond.io/)
-- [OpenAPI](openapi/respond-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/respond.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/respond.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Respond.io Tags and Custom Fields API
-
-Manage workspace tags (create, update, delete) and add or remove them on contacts, plus list and create custom fields used to store structured contact metadata.
-
-- **Human URL:** [https://developers.respond.io/](https://developers.respond.io/)
-- **Base URL:** `https://api.respond.io/v2`
-
-#### Tags
-
-- Tags
-- Custom Fields
-- Metadata
-
-#### Properties
-
-- [Documentation](https://developers.respond.io/)
-- [OpenAPI](openapi/respond-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/respond.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/respond.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Respond.io Webhooks API
-
-Subscribe to platform events (new message, message status, new contact, conversation opened/closed) delivered to your server as structured JSON payloads over HTTPS.
-
-- **Human URL:** [https://developers.respond.io/](https://developers.respond.io/)
-- **Base URL:** `https://api.respond.io/v2`
-
-#### Tags
-
-- Webhooks
-- Events
-- Notifications
-
-#### Properties
-
-- [Documentation](https://developers.respond.io/)
-- [OpenAPI](openapi/respond-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Review](review.yml)
-
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/respond-io)
 - [Website](https://respond.io/)
 - [Documentation](https://developers.respond.io/)
-- [Plans](plans/respond-plans-pricing.yml)
-- [Rate Limits](rate-limits/respond-rate-limits.yml)
-- [Fin Ops](finops/respond-finops.yml)
+- [Pricing](https://respond.io/pricing)
+- [Blog](https://respond.io/blog/rss.xml)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 39.2** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 54.1 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 32.1 |
+| Access clarity | 50.0 |
+
+**Agent readiness 24.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/respond/](https://apis.io/providers/respond/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Respond.io: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/respond/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
