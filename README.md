@@ -85,11 +85,38 @@ Everything profiled for Respond.io is published on APIs.io rather than in this r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Respond Webhooks](https://apis.io/asyncapis/respond/respond-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Respond Agentic Access](https://apis.io/agentic-access/respond/respond-agentic-access/)
+- [Respond.io Agentic Access](https://apis.io/agentic-access/respond/respond-agentic-access/)
+
+#### JSON Schema (10)
+
+The data models the API reads and writes.
+
+- [Channel](https://apis.io/schemas/respond/respond-channel/)
+- [Contact](https://apis.io/schemas/respond/respond-contact/)
+- [ContactCreate](https://apis.io/schemas/respond/respond-contact-create/)
+- [Conversation](https://apis.io/schemas/respond/respond-conversation/)
+- [CustomField](https://apis.io/schemas/respond/respond-custom-field/)
+- [Message](https://apis.io/schemas/respond/respond-message/)
+- [MessageResult](https://apis.io/schemas/respond/respond-message-result/)
+- [MessageSend](https://apis.io/schemas/respond/respond-message-send/)
+- [Pagination](https://apis.io/schemas/respond/respond-pagination/)
+- [Tag](https://apis.io/schemas/respond/respond-tag/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Respond Context](https://apis.io/jsonld/respond/respond-context/)
 
 #### Collections (7)
 
@@ -103,31 +130,37 @@ Postman and Open Collection request collections.
 - [Respond.io Developer Comments Messages API](https://apis.io/collections/respond/open-respond-messages-api/)
 - [Respond.io Developer Comments Tags API](https://apis.io/collections/respond/open-respond-tags-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Respond.io API Rules](https://apis.io/rules/respond/respond-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Respond Authentication](https://apis.io/security/respond/respond-authentication/)
-- [Respond Domain Security](https://apis.io/security/respond/respond-domain-security/)
-- [Respond Trust Center](https://apis.io/security/respond/respond-trust-center/)
+- [Respond.io Authentication](https://apis.io/security/respond/respond-authentication/)
+- [Respond.io Domain Security](https://apis.io/security/respond/respond-domain-security/)
+- [Respond.io Trust Center](https://apis.io/security/respond/respond-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Respond Plans Pricing](https://apis.io/plans/respond/respond-plans-pricing/)
+- [Respond.io Plans Pricing](https://apis.io/plans/respond/respond-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Respond Rate Limits](https://apis.io/rate-limits/respond/respond-rate-limits/)
+- [Respond.io Rate Limits](https://apis.io/rate-limits/respond/respond-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Respond Finops](https://apis.io/finops/respond/respond-finops/)
+- [Respond.io Finops](https://apis.io/finops/respond/respond-finops/)
 
 ## Where to find this API
 
@@ -135,23 +168,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://respond.io/)
 - [Documentation](https://developers.respond.io/)
+- [Getting started](https://respond.io/blog/whatsapp-crm)
 - [Pricing](https://respond.io/pricing)
+- [Support](https://respond.io/help)
 - [Blog](https://respond.io/blog/rss.xml)
+- [Security](https://respond.io/security)
+- [Compliance](https://trust.respond.io/)
+- [Terms of service](https://respond.io/legal-notice)
+- [Privacy policy](https://respond.io/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 39.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 41.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 54.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 59.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 50.0 |
+| Access clarity | 46.8 |
 
-**Agent readiness 24.8** — agent-aware
+**Agent readiness 32.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -161,8 +200,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -174,8 +213,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/respond/](https://apis.io/providers/respond/).
 
