@@ -170,6 +170,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://developers.respond.io/)
 - [Getting started](https://respond.io/blog/whatsapp-crm)
 - [Pricing](https://respond.io/pricing)
+- [Sign up](https://app.respond.io/user/register)
 - [Support](https://respond.io/help)
 - [Blog](https://respond.io/blog/rss.xml)
 - [Security](https://respond.io/security)
